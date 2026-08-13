@@ -1,4 +1,4 @@
-# E-Commerce Sales Analysis
+#Brazil E-Commerce Sales Analysis
 
 A comprehensive data analysis project of the **Brazilian E-Commerce Public Dataset by Olist**, featuring in-depth exploratory data analysis, data visualization, and actionable business insights.
 
